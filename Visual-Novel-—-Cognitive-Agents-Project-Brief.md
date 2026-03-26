@@ -1,4 +1,4 @@
-# THRESHOLD
+# THE LAST COMMAND 
 
 *Visual Novel · Cognitive Agents Project Brief*  
 *Twine · Python · 2025–2026*
