@@ -2,8 +2,6 @@
 *Fakultet organizacije i informatike*
 *Varaždin*
 
----
-
 # THE LAST COMMAND 
 PROJEKT IZ KOLEGIJA PLATFORME ZA RAZVOJ RAČUNALNIH IGARA
 
