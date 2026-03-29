@@ -52,7 +52,23 @@ Zbog svojih filozofskih elemenata i tematike, igra je namijenjena igračima koji
 ## 3.  PRIČA I OKRUŽENJE
 ### 3.1. Narativ
 
+Igra prati priču čovjeka koji se budi na izvanzemaljskom brodu bez ikakvih sjećanja. Odmah na početku jasno je da nije tamo svojom voljom, nego kao neka vrsta eksperimentalnog subjekta kojeg izvanzemaljci promatraju.
+
+Tijekom igre igrač istražuje različite dijelove broda i pokušava shvatiti gdje se nalazi i što se zapravo događa. U tome mu pomaže glas u njegovoj glavi, narator, koji mu daje upute i objašnjava situaciju. Međutim, kako igra napreduje, postaje sve jasnije da narator možda nije potpuno pouzdan i da ima vlastite ciljeve.
+
+Kroz razgovore s izvanzemaljcima i istraživanje prostorija, igrač postupno saznaje kako oni vide ljude i Zemlju. Zemlju opisuju kao “death world”, odnosno planet na kojem se život razvijao kroz stalnu borbu za opstanak, što im je neobično i teško razumljivo.
+
+Priča se razvija kroz odluke koje igrač donosi. Može slušati naratora, ignorirati ga ili pokušati sam istražiti situaciju. Te odluke utječu na to kako će se igra odvijati i do kojeg će kraja igrač doći. Na kraju igre otkriva se prava uloga naratora, što daje novi smisao svemu što se događalo tijekom igre.
+
 ### 3.2. Opis svijeta igre
+
+Radnja igre odvija se na velikom izvanzemaljskom brodu koji kruži oko Zemlje u budućnosti. Brod je tehnološki vrlo napredan, ali ne izgleda kao ljudska tehnologija.
+
+Unutar broda postoje različite prostorije, poput laboratorija, inženjerskih dijelova i arhive, a svaka ima svoju funkciju i daje igraču novi uvid u to kako izvanzemaljci funkcioniraju.
+
+Izvanzemaljci nisu agresivni niti pokušavaju napasti igrača. Oni ljude gledaju kao nešto što treba proučiti, slično kao što ljudi proučavaju životinje ili prirodu. Ne razumiju dobro koncepte poput nasilja, laganja ili skrivanja informacija, što ih čini dosta drugačijima od ljudi.
+
+Zemlja se u igri prikazuje kao “death world”, što znači da su se sva živa bića razvijala kroz borbu i preživljavanje. To je jedna od glavnih ideja igre i razlog zašto su ljudi izvanzemaljcima toliko zanimljivi, ali i pomalo zastrašujući.
 
 ### 3.3. Likovi 
 
