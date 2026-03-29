@@ -14,28 +14,31 @@ Varaždin 2026.
 ## 1.  Sažetak
 ### 1.1 Koncept igre
 
-Ova igra je narativna visual novel sci-fi avantura u kojoj igrač preuzima ulogu čovjeka koji se budi kao eksperimentalni subjekt na izvanzemaljskom brodu, bez sjećanja na prethodne događaje. Kroz istraživanje različitih prostorija broda i interakciju s izvanzemaljcima te glasom u vlastitoj glavi (naratorom), igrač donosi odluke koje oblikuju tijek priče i vode do više mogućih završetaka.
+Ova igra je narativna sci-fi visual novel avantura koja igraču pruža iskustvo istraživanja, donošenja odluka i postupnog otkrivanja skrivene istine. Igrač preuzima ulogu čovjeka koji se budi kao eksperimentalni subjekt na izvanzemaljskom brodu, bez sjećanja na prethodne događaje i okolnosti koje su dovele do njegove situacije.
 
-Igra se temelji na izborima, istraživanju i postupnom otkrivanju istine o naratoru, izvanzemaljcima i samoj prirodi čovječanstva.
+Kroz kretanje po različitim dijelovima broda, igrač istražuje prostorije, promatra druge uzorke i komunicira s izvanzemaljcima koji ga proučavaju. Paralelno s time, u njegovoj glavi prisutan je glas naratora koji ga usmjerava i daje upute, ali čija se pouzdanost postupno dovodi u pitanje.
+
+Igra se temelji na sustavu izbora gdje svaka odluka, bilo da se radi o poslušnosti, znatiželji, skepticizmu ili agresiji, utječe na razvoj priče i vodi prema različitim završecima. Kroz ove odluke igrač oblikuje vlastiti pristup situaciji i odnos prema svijetu u kojem se nalazi.
 
 ### 1.2 Jedinstvenost
 
-Igra se ističe kroz:
+Ova igra se ističe kroz kombinaciju elemenata koji stvaraju jedinstveno iskustvo:
 
-* Nepouzdanog naratora koji vodi igrača, ali ga istovremeno manipulira
-* Filozofsku dilemu između ljudske agresivne prirode i pasivnog, znatiželjnog ponašanja izvanzemaljaca
-* Sustav odluka koji prati ponašanje igrača (poslušnost, znatiželja, agresija, skepticizam) i utječe na kraj
-* Neprijeteće izvanzemaljce koji ne razumiju nasilje i time stvaraju nelagodu
-* Višestruke završetke, uključujući skriveni završetak koji igrač može otkriti samo istraživanjem
+* Nepouzdani narator koji djeluje kao vodič, ali istovremeno manipulira igračevim odlukama i percepcijom stvarnosti
+* Filozofski fokus na pitanje prirode života, evolucije i ponašanja – suprotstavljanje ljudske sklonosti nasilju i preživljavanju s pasivnim i analitičkim pristupom izvanzemaljaca
+* Sustav varijabli ponašanja (poslušnost, znatiželja, agresija, skepticizam) koji kontinuirano prati igračeve odluke i utječe na tijek igre i završetak
+* Neprijeteći izvanzemaljci koji ne razumiju koncepte poput nasilja, skrivanja informacija ili manipulacije, čime stvaraju suptilan osjećaj nelagode
+* Grananje priče i višestruki završeci, uključujući i skriveni završetak koji zahtijeva istraživanje i odstupanje od očekivanog ponašanja
+
+Igra ne nudi jasne odgovore, već potiče igrača na razmišljanje i interpretaciju vlastitih odluka i posljedica.
 
 ### 1.3 Ciljana publika 
 
-Igra je namijenjena:
+Igra je namijenjena prvenstveno igračima koji vole pričom vođene igre i donošenje odluka koje utječu na razvoj radnje. Posebno će se svidjeti ljubiteljima visual novela i sci-fi tematike, ali i svima koji vole istraživati i postupno otkrivati što se zapravo događa u igri.
 
-* ljubiteljima visual novela i narativnih igara
-* igračima koji vole moralne izbore i priče s više završetaka
-* fanovima sci-fi tematike i filozofskih pitanja
-* studentima i mlađoj publici (16+) koji traže kraće, ali atmosferične igre
+Ciljana publika su mlađi i studentski igrači, ali i šira publika koja traži kraće, atmosferično iskustvo bez potrebe za kompleksnim gameplay mehanikama. Igra ne zahtijeva brzo reagiranje ni napredne vještine, već se fokusira na priču, odluke i doživljaj, pa je pristupačna i onima koji inače ne igraju često igre.
+
+Zbog svojih filozofskih elemenata i tematike, igra je namijenjena igračima koji vole razmišljati o izborima koje donose i njihovim posljedicama, a ne samo pasivno pratiti radnju.
 
 ## 2.  IGRANJE
 
