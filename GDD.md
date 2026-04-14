@@ -38,10 +38,17 @@ Igra je namijenjena prvenstveno igračima koji vole pričom vođene igre i dono�
 
 Ciljana publika su mlađi i studentski igrači, ali i šira publika koja traži kraće, atmosferično iskustvo bez potrebe za kompleksnim gameplay mehanikama. Igra ne zahtijeva brzo reagiranje ni napredne vještine, već se fokusira na priču, odluke i doživljaj, pa je pristupačna i onima koji inače ne igraju često igre.
 
-Zbog svojih filozofskih elemenata i tematike, igra je namijenjena igračima koji vole razmišljati o izborima koje donose i njihovim posljedicama, a ne samo pasivno pratiti radnju.
+Zbog svojih filozofskih elemenata i tematike, igra je posebno namijenjena igračima koji vole razmišljati o priči i aktivno sudjelovati u njenom razumijevanju. Radnja nije potpuno direktno objašnjena, već zahtijeva pažnju, povezivanje informacija i interpretaciju događaja.
+
+Igra će najviše odgovarati igračima koji uživaju u dubljim pričama, moralnim dilemama i analiziranju svojih odluka, a manje onima koji traže brzu akciju ili jednostavnu, jasno definiranu radnju.
 
 ## 2.  Igranje
 ### 2.1. Osnovne mehanike igre 
+
+Threshold je vizualna novela s elementima polu-slobodnog istraživanja. Igrač se kreće kroz brod klikom na interaktivne zone unutar ilustriranih scena, tj. vrata svojevsrnih. Likovi i objekti su klikabilni elementi koji pokreću tranzicije između prostorija ili dijaloge. Dijalog je osnovna mehanika kroz koju igrač dobiva sve informacije, donosi odluke i nesvjesno oblikuje svoju sudbinu. Ne postoje klasični indikatori napretka, jedini vodič je naratorov glas. Igra prati četiri varijable ponašanja u pozadini: znatiželju, skepticizam, popustljivost i agresivnost. Svaki dijalog koji igrač odabere tiho inkrementira jednu ili više tih varijabli, što na kraju određuje kako naratorov završni monolog izgleda. Igrač nikada ne vidi te vrijednosti, cijela mehanika ostaje nevidljiva.
+
+Igra koristi kognitivne agente implementirane kroz Python server koji generira ambijentalni i eksplorativni dijalog u realnom vremenu, dok su ključni narativni momenti preddefinirani tekst koji agent ne može promijeniti.
+
 
 ### 2.2. Progresija igre
 
