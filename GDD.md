@@ -52,9 +52,27 @@ Igra koristi kognitivne agente implementirane kroz Python server koji generira a
 
 ### 2.2. Progresija igre
 
+Igra je podijeljena u tri glavne faze koje zajedno čine cjelokupno iskustvo i postupno uvode igrača u svijet, mehanike i glavne teme priče.
+
+Prva faza je linearni uvod koji započinje u komori za buđenje. Igrač se budi bez sjećanja i kroz prve interakcije upoznaje osnovne mehanike igre, poput donošenja odluka i interakcije s okolinom. Nakon izlaska iz komore, kreće se kroz hodnik i dolazi do prostora ispred kontrolne sobe. Ova faza služi kao uvod u atmosferu igre, uspostavlja odnos između igrača, naratora i izvanzemaljaca te postavlja ton i glavna pitanja koja će se dalje razvijati.
+
+Druga faza je polu-slobodno istraživanje u kojem igrač može posjetiti tri ključne prostorije: arhivu (Archive), laboratorij (Specimen Bay) i inženjersku sobu (Engineering Bay). U svakoj od njih dobiva dio pristupnog frekvencijskog koda od Kartografa, Analitičara i Inženjera. Redoslijed posjeta je slobodan, ali sve tri prostorije moraju biti posjećene kako bi se omogućio daljnji napredak. Tijekom ove faze igrač donosi odluke koje utječu na razvoj varijabli i kasniji završetak igre.
+
+Treća faza je linearna završnica koja započinje povratkom u prostor ispred kontrolne sobe i otključavanjem vrata pomoću prikupljenog koda. Završetak igre ovisi o dominantnoj varijabli igrača, ali i o tome je li otkriven tajni put kroz inženjerski dio broda koji vodi do jezgre.
+
+Postoji pet mogućih završetaka: četiri u kontrolnoj sobi (Promatrač, Sumnjičavac, Instrument i Borac) te jedan tajni završetak u jezgri broda, koji se dodatno može granati ovisno o igračevim prethodnim odlukama.
+
 ### 2.3. Izazovi i nagrade
 
+Klasičnih izazova u smislu prepreka ili neuspjeha nema. Izazov je interpretacijske prirode, dakle igrač mora razumjeti što se zapravo događa bez da mu igra to eksplicitno kaže. Nagrada nije pobjeda nego razumijevanje. Igrač koji pažljivo čita dijalog, vraća se u prostorije koje je već posjetio i pita pitanja koja ne napreduju priču direktno, taj igrač dobiva bogatiji završetak i pristup tajnom putu. Igra nagrađuje znatiželju i skepticizam pasivno, bez ikakvog vizualnog feedbacka. Tri mini-igre ekspresije karaktera u prostoru aliena (test uzoraka, arhivski test, test uzorka) ne ocjenjuju igrača nego ga otkrivaju, zapravo nema točnih odgovora.
+
 ### 2.4. Sučelje i korisničko iskustvo
+
+Sučelje je namjerno minimalno kako bi fokus ostao na priči i atmosferi, bez distrakcija. Nema klasičnog HUD-a, vidljivih statistika niti mape, a igrač se oslanja isključivo na vizualne elemente unutar same scene. Navigacija se odvija klikom na interaktivne zone unutar ilustriranih prostorija, čime se potiče osjećaj istraživanja i prirodnog kretanja kroz prostor.
+
+Dijalog je prikazan u formatu visual novele, s portretima likova i tekstom ispod, što omogućuje jasno praćenje komunikacije i emocionalnog tona razgovora. U donjem kutu ekrana nalazi se mali dnevnik naratorovog dijaloga koji igrač može otvoriti kako bi ponovno pregledao prethodne informacije. To je jedini UI element koji nije dio samog svijeta igre, ali je uveden radi lakšeg praćenja priče.
+
+Igra se pokreće kao web aplikacija koristeći Twine engine sa SugarCube 2 formatom, a hostana je na Python/Flask serveru na Debian/Ubuntu operativnom sustavu. Interakcija se odvija putem miša, odnosno odabirom ponuđenih opcija i klikom na elemente unutar scene. Kao potencijalno proširenje planira se uvođenje glasovne interakcije kroz kognitivne agente, čime bi se dodatno povećala uronjenost igrača u iskustvo.
 
 ## 3.  PRIČA I OKRUŽENJE
 ### 3.1. Narativ
