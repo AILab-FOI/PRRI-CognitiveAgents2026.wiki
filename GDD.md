@@ -188,9 +188,62 @@ Glazba se mijenja ovisno o situaciji i dijelu broda u kojem se igrač nalazi, pr
 ## 6.  TEHNIČKI OPIS
 ### 6.1. Stroj igre
 
+Igra se razvija koristeći Twine engine koji omogućuje izradu narativno vođenih iskustava temeljenih na grananju dijaloga, varijablama i interaktivnim scenama.
+
+Frontend igre izvodi se unutar web preglednika koristeći HTML, CSS i JavaScript, dok je backend implementiran pomoću Python Flask servera. Flask služi za komunikaciju između igre i dodatnih sustava poput kognitivnih agenata koji generiraju određene dijelove dijaloga i ambijentalnih reakcija u stvarnom vremenu.
+
+Sustav igre temelji se na kombinaciji unaprijed definiranog narativa i dinamičkih reakcija:
+
+Glavni narativni događaji, ključni dijalozi i završeci unaprijed su napisani i kontrolirani kroz Twine strukturu.
+
+Kognitivni agenti koriste se za generiranje dodatnih komentara, ambijentalnih dijaloga i reakcija koje povećavaju osjećaj živog svijeta.
+
+Sustav skrivenih varijabli prati igračev stil ponašanja kroz četiri glavne kategorije: znatiželja, skepticizam, popustljivost i agresivnost.
+
+Biochip signal sustav služi kao narativni i gameplay element kojim igrač prikuplja pristupne kodove potrebne za ulazak u kontrolnu sobu.
+
 ### 6.2. Platforme
 
+Igra je primarno razvijena za PC platformu i izvodi se kroz web preglednik.
+
+Podržane platforme uključuju:
+Windows 10 i noviji, Linux distribucije (Ubuntu/Debian) i macOS.
+
+Planirano hostanje igre izvodi se putem Flask servera na Linux sustavu, čime se omogućuje online pristup bez potrebe za lokalnom instalacijom.
+
 ### 6.3. Sustavski zahtjevi
+
+**Minimalni zahtjevi:**
+
+Operativni sustav: Windows 10 / Ubuntu 22.04 / macOS Monterey
+
+Procesor: Dual-core 2.0 GHz
+
+RAM: 4 GB
+
+Grafika: Integrirana grafička kartica s podrškom za WebGL
+
+Pohrana: 500 MB slobodnog prostora
+
+Internet veza za online funkcionalnosti i komunikaciju s Python serverom
+
+Moderni web preglednik (Chrome, Firefox, Edge)
+
+**Preporučeni zahtjevi:**
+
+Operativni sustav: Windows 11 / Ubuntu 24.04 / noviji macOS
+
+Procesor: Quad-core 3.0 GHz
+
+RAM: 8 GB
+
+Grafika: Dedicated GPU ili novija integrirana grafika
+
+Stabilna internetska veza
+
+SSD pohrana
+
+Igra nema visoke hardverske zahtjeve jer se fokusira na narativ, dijalog i atmosferu umjesto na kompleksnu grafiku.
 
 ## 7.  PLAN RAZVOJA
 ### 7.1. Ključne točke
