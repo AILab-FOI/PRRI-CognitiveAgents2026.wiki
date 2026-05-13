@@ -97,10 +97,67 @@ Zemlja se u igri prikazuje kao “death world”, što znači da su se sva živa
 
 ### 3.3. Likovi 
 
+**Igrač**
+
+Glavni protagonist igre je čovjek koji se budi na izvanzemaljskom brodu bez jasnih sjećanja na svoju prošlost i okolnosti koje su dovele do njegovog dolaska. Tijekom igre igrač nikada ne saznaje njegovo ime, čime se dodatno naglašava osjećaj izgubljenosti i lika.
+
+Igračev lik služi kao perspektiva kroz koju igrač istražuje brod, izvanzemaljce i vlastiti identitet. Njegova osobnost nije unaprijed definirana, već se oblikuje kroz odluke koje igrač donosi tijekom dijaloga i interakcije s okolinom.
+
+Kroz sustav varijabli ponašanja (znatiželja, skepticizam, popustljivost i agresivnost), igrač postupno definira kako protagonist reagira na nepoznato okruženje, druge likove i informacije koje otkriva tijekom igre.
+
+**Narator**
+
+Narator je glas prisutan u protagonistovoj glavi od samog početka igre. U početku djeluje kao vodič koji igraču objašnjava osnovnu situaciju, daje upute i pokušava umiriti igrača tijekom susreta s izvanzemaljcima.
+
+Kako priča napreduje, postaje jasno da narator nije potpuno pouzdan te da skriva informacije i manipulira igračevom percepcijom događaja. Iako se predstavlja kao saveznik, njegovi stvarni motivi ostaju nejasni sve do završnice igre.
+
+Kasnije se otkriva da je narator zapravo čovjek koji se već dugo nalazi na brodu i koristi igrača kako bi ponovno preuzeo kontrolu nad izvanzemaljskim brodom.
+
+Narator predstavlja suprotnost izvanzemaljcima. Za razliku od njih, razumije ljudsku psihologiju, emocije, manipulaciju i kontradikcije ljudskog ponašanja. Njegov dijalog često kombinira humor, filozofska promišljanja i prikrivenu emocionalnu nestabilnost.
+
+**Kartograf (The Cartographer)**
+
+Kartograf je jedan od glavnih izvanzemaljskih istraživača na brodu i zadužen je za proučavanje Zemlje, društvenih obrazaca i razvoja ljudske civilizacije.
+
+Nalazi se u arhivu broda, prostoru ispunjenom projekcijama Zemlje, povijesnim događajima i podacima o ljudskom ponašanju. Tijekom razgovora s igračem analizira koncepte poput rata, suradnje, žrtvovanja i društvenih odnosa.
+
+Kartograf promatra čovječanstvo kao izrazito nestabilan, ali fascinantan oblik života koji se ne ponaša prema obrascima poznatim ostatku svemira. Posebno ga zbunjuje ljudska sposobnost istovremene suradnje i sukoba.
+
+Njegov govor je smiren, analitičan i filozofski, a dijalozi s njim često istražuju teme evolucije, sukoba i značenja ljudskog ponašanja.
+
+**Analitičar (The Analyst)**
+
+Analitičar je izvanzemaljac odgovoran za biološka i psihološka istraživanja ljudi. Nalazi se u laboratorijskom dijelu broda (Specimen Bay), gdje proučava ljudsku biologiju, ponašanje i način razmišljanja.
+
+On je lik koji je izravno povezan s biochip implantatom ugrađenim u protagonistov mozak te s modifikacijama njegovih stresnih reakcija i pamćenja.
+
+Analitičar ljude promatra kao nestabilne i teško klasificirane organizme koji istovremeno pokazuju kontradiktorna ponašanja. Posebno ga fascinira ljudska sposobnost djelovanja unatoč nesigurnosti i neriješenim pitanjima.
+
+Njegov način komunikacije izrazito je hladan, precizan i znanstven, bez razumijevanja ljudskih moralnih vrijednosti ili emocionalnih reakcija.
+
+**Inženjer (The Engineer)**
+
+Inženjer je izvanzemaljac zadužen za proučavanje ljudske tehnologije i predmeta donesenih sa Zemlje. Nalazi se u inženjerskom dijelu broda gdje analizira funkciju i svrhu različitih ljudskih objekata.
+
+Za razliku od ostalih izvanzemaljaca, Inženjer se fokusira na praktične i funkcionalne aspekte ljudske civilizacije, ali pritom često ne razumije emocionalnu ili simboličku vrijednost predmeta koje proučava.
+
+Kroz interakcije s igračem proučava objekte poput kamere i oružja, pokušavajući razumjeti zašto ljudi stvaraju tehnologiju koja nije isključivo utilitarna.
+
+Njegov dijalog istražuje teme memorije, značenja iskustava i odnosa između tehnologije i ljudskih emocija. Kroz razgovore s njim igrač dobiva posljednji dio pristupnog signala potrebnog za ulazak u kontrolnu sobu.
+
+**Iznimka (Exception)**
+
+Exception je izvanzemaljac koji se razlikuje od ostalih pripadnika svoje vrste. Za razliku od drugih aliena koji ljude promatraju isključivo kao istraživačke subjekte, Exception pokazuje interes za ljudske emocije, identitet i način razmišljanja.
+
+Tijekom igre razgovara s protagonistom o sjećanjima, izborima i ljudskoj prirodi te postupno otkriva informacije koje dovode u pitanje naratorovu verziju događaja. Njegov dijalog ima mirniji i osobniji ton od ostalih izvanzemaljaca te igra važnu ulogu u otkrivanju istine o brodu i protagonistu.
+
+
 ## 4.  VIZUALI
 ### 4.1 Vizualni stil
 Vizualni identitet igre temelji se na mračnoj i atmosferičnoj sci-fi estetici koja kombinira minimalistički futurizam s organskim, gotovo neprirodnim elementima. Glavni cilj vizualnog stila je stvoriti osjećaj izolacije, nelagode i konstantne nesigurnosti tijekom istraživanja izvanzemaljskog broda.
+
 Dominantne boje su tamni tonovi crne, sive i metalik plave, uz kontrastne narančaste i zlatne svjetlosne detalje koji predstavljaju izvanzemaljsku tehnologiju i energetske sustave broda. Rasvjeta je prigušena i fokusirana, čime se dodatno naglašavaju ogromni prazni prostori i osjećaj hladnoće okruženja.
+
 Arhitektura broda koristi kombinaciju biomehaničkih i geometrijskih oblika. Zidovi, podovi i stropovi djeluju kao da su istovremeno tehnološki konstruirani i organski uzgojeni, što stvara dojam da brod nije u potpunosti “stroj” u ljudskom smislu riječi. Površine su reflektirajuće, ispunjene sitnim svjetlosnim uzorcima, kružnim strukturama i apstraktnim simbolima koji podsjećaju na nepoznat sustav komunikacije.
 Vizualni stil igre naglašavaju atmosferu i misterij umjesto akcije. Fokus nije na spektaklu nego na osjećaju stranosti i nepoznatog.
 
