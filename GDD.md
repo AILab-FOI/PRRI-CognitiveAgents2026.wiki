@@ -247,10 +247,109 @@ Igra nema visoke hardverske zahtjeve jer se fokusira na narativ, dijalog i atmos
 
 ## 7.  PLAN RAZVOJA
 ### 7.1. Ključne točke
+Razvoj igre podijeljen je u nekoliko glavnih faza:
+
+**1. Predprodukcija**
+
+- Razrada glavnog koncepta i filozofije igre
+
+- Pisanje GDD dokumentacije
+
+- Definiranje glavnih likova, prostorija i završetaka
+
+- Izrada konceptualnog vizualnog identiteta
+
+- Pisanje glavnog dijaloga i narativnih grana
+
+**2. Prototip**
+
+- Implementacija osnovne Twine strukture
+
+- Izrada sustava dijaloga i varijabli ponašanja
+
+- Implementacija navigacije između prostorija
+
+- Testiranje grananja priče i završetaka
+
+- Integracija osnovnog UI sustava
+
+**3. Produkcija**
+
+- Izrada finalnih ilustracija prostorija i likova
+
+- Dodavanje glazbe i ambijentalnih zvukova
+
+- Implementacija Python Flask servera
+
+- Integracija kognitivnih agenata
+
+- Dodavanje animiranih prijelaza i efekata biochip distorzije
+
+- Implementacija signal sustava i puzzle elemenata
+
+**4. Testiranje i balansiranje**
+
+- Testiranje svih mogućih narativnih grana
+
+- Ispravljanje logičkih grešaka u dijalozima
+
+- Balansiranje ritma istraživanja i količine informacija
+
+- Testiranje stabilnosti servera i web aplikacije
+
+- Prikupljanje feedbacka od testnih igrača
+
+**5. Završna faza**
+
+- Finalni polish vizuala i zvuka
+
+- Optimizacija performansi
+
+- Priprema promotivnih materijala
+
+- Online objava igre
 
 ### 7.2. Pregled proračuna
+Budući da je riječ o studentskom projektu manjeg opsega, većina razvoja temelji se na vlastitom radu članova tima.
+Većina korištenih tehnologija temelji se na open-source alatima poput Twinea, Python Flaska i web tehnologija, čime se značajno smanjuju troškovi razvoja.
+
+Glavne kategorije troškova uključuju: 
+
+Server i hosting domena: 100-200€.
 
 ### 7.3. Analiza rizika
+
+**Tehnički rizici**
+
+- Problemi s integracijom kognitivnih agenata i Flask servera
+
+- Moguće performansne poteškoće kod dinamičkog generiranja dijaloga
+
+- Kompatibilnost između različitih preglednika i uređaja
+
+**Dizajnerski rizici**
+
+- Prevelika količina dijaloga može usporiti tempo igre
+
+- Postoji rizik da igrači ne razumiju određene dijelove priče ili simbolike
+
+
+
+**Produkcijski rizici**
+
+- Ograničeno vrijeme razvoja
+
+- Studentske obaveze članova tima
+
+- Potreba za usklađivanjem narativa, vizuala i gameplay sustava
+
+**Rješenja rizika**
+
+- Rana izrada funkcionalnog prototipa
+
+- Kontinuirano testiranje dijaloga
+
+- Jasna podjela zadataka među članovima tima
 
 ## 8.  MARKETING I MONETIZACIJA
 ### 8.1. Marketinška strategija
