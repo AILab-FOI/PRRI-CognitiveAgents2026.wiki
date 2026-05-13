@@ -118,6 +118,9 @@ Kroz prozore i pojedine dijelove broda povremeno je vidljiva Zemlja, čime se do
 ### 5.1. Zvučni efekti
 
 ### 5.2. Glazba
+Glazba u igri temelji se na ambijentalnim i atmosferičnim sci-fi kompozicijama koje prate emocionalni ton priče i istraživanja.
+Korišteni su spori tonovi, duboki ambijentalni zvukovi i minimalističke melodije koje pojačavaju osjećaj izolacije i nepoznatog prostora.
+Glazba se mijenja ovisno o situaciji i dijelu broda u kojem se igrač nalazi, pri čemu mirniji dijelovi koriste tiše i suptilnije kompozicije, dok važni narativni trenuci imaju intenzivniju atmosferu.
 
 ## 6.  TEHNIČKI OPIS
 ### 6.1. Stroj igre
