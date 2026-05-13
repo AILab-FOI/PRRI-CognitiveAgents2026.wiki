@@ -354,15 +354,65 @@ Server i hosting domena: 100-200€.
 ## 8.  MARKETING I MONETIZACIJA
 ### 8.1. Marketinška strategija
 
+Marketinška strategija fokusira se na online promociju unutar indie i visual novel zajednice.
+
+**Glavni promotivni kanali:**
+
+- YouTube teaser i trailer
+
+- TikTok i Instagram kratki atmosferski videozapisi
+
+- Reddit zajednice vezane uz visual novele i sci-fi igre
+
+- itch.io stranica projekta
+
+- Discord server za razvojne novosti i feedback
+
+**Naglasak promocije bit će na:**
+
+- Atmosferi i misterioznom tonu igre
+
+- Filozofskim dijalozima i nepouzdanom naratoru
+
+- Vizualnom identitetu izvanzemaljskog broda
+
+- Grananju priče i višestrukim završecima
+
+Planira se objava kratkog demo iskustva koje uključuje uvodni dio igre i jednu istraživačku prostoriju kako bi igrači mogli isprobati osnovne mehanike i atmosferu.
+
 ### 8.2. Strategija monetizacije
+
+Projekt je zamišljen prvenstveno kao studentski i portfolio projekt te monetizacija nije glavni cilj razvoja.
+
+**Planirana distribucija:**
+
+- Besplatna objava na itch.io platformi
+
+- Mogućnost dobrovoljnih donacija putem “pay what you want” modela
+
+U slučaju daljnjeg razvoja projekta moguće je: dodavanje proširenih narativnih sadržaja, implementacija dodatnih završetaka i prostorija te komercijalna Steam verzija s proširenim sadržajem.
 
 ## 9.  DODACI
 ### 9.1. Reference
-
+Inspiracija je preuzeta iz kombinacije filozofskog sci-fi pripovijedanja, psihološke atmosfere i narativno vođenog gameplaya.
 ### 9.2. Izvori i licence
 
 ### 9.3. Rječnik
 
-
+| Pojam | Značenje |
+|---|---|
+| Deathworld | Planet čiji se život razvijao kroz ekstremno nasilne i kompetitivne uvjete |
+| Biochip | Implantat ugrađen u protagonistov mozak koji prevodi jezik i povezuje ga sa sustavima broda |
+| Signal | Frekvencijski kod dobiven kroz interakcije s izvanzemaljcima |
+| Signal carriers | Glavni izvanzemaljski istraživači čiji dijalozi omogućuju pristup kontrolnoj sobi |
+| The Exception | Izvanzemaljac koji odstupa od ponašanja ostatka svoje vrste |
+| Greater Design | Filozofski koncept koji predstavlja potragu za univerzalnim smislom i uzorkom postojanja |
+| Federation | Globalna ljudska politička struktura nastala nakon dolaska izvanzemaljaca |
+| Specimen Bay | Laboratorijski dio broda za biološko i psihološko proučavanje ljudi |
+| Archive | Arhivski dio broda posvećen proučavanju povijesti i društva Zemlje |
+| Engineering Bay | Dio broda u kojem se proučava ljudska tehnologija i predmeti |
+| Fusion Core | Skriveni dio broda kojem narator nema pristup i koji je povezan s tajnim završetkom |
+| Compliance / Aggression / Skepticism / Curiosity | Glavne skrivene gameplay varijable koje određuju razvoj završetka |
+| Narrator | Glas u protagonistovoj glavi koji ga vodi kroz brod, ali skriva vlastite motive |
 
 
