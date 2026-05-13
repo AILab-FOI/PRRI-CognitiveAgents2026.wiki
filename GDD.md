@@ -99,11 +99,21 @@ Zemlja se u igri prikazuje kao “death world”, što znači da su se sva živa
 
 ## 4.  VIZUALI
 ### 4.1 Vizualni stil
+Vizualni identitet igre temelji se na mračnoj i atmosferičnoj sci-fi estetici koja kombinira minimalistički futurizam s organskim, gotovo neprirodnim elementima. Glavni cilj vizualnog stila je stvoriti osjećaj izolacije, nelagode i konstantne nesigurnosti tijekom istraživanja izvanzemaljskog broda.
+Dominantne boje su tamni tonovi crne, sive i metalik plave, uz kontrastne narančaste i zlatne svjetlosne detalje koji predstavljaju izvanzemaljsku tehnologiju i energetske sustave broda. Rasvjeta je prigušena i fokusirana, čime se dodatno naglašavaju ogromni prazni prostori i osjećaj hladnoće okruženja.
+Arhitektura broda koristi kombinaciju biomehaničkih i geometrijskih oblika. Zidovi, podovi i stropovi djeluju kao da su istovremeno tehnološki konstruirani i organski uzgojeni, što stvara dojam da brod nije u potpunosti “stroj” u ljudskom smislu riječi. Površine su reflektirajuće, ispunjene sitnim svjetlosnim uzorcima, kružnim strukturama i apstraktnim simbolima koji podsjećaju na nepoznat sustav komunikacije.
+Vizualni stil igre naglašavaju atmosferu i misterij umjesto akcije. Fokus nije na spektaklu nego na osjećaju stranosti i nepoznatog.
 
 ### 4.2 Dizajn likova
-
+Dizajn likova temelji se na kontrastu između ljudi i izvanzemaljskih bića kako bi se dodatno naglasio osjećaj stranosti i nelagode tijekom igre.
+Igračev lik prikazan je realistično i proporcionalno ljudskoj anatomiji, dok su izvanzemaljci prikazani kao visoka humanoidna bića izduženih proporcija. Njihov izgled kombinira organske i tehnološke elemente, zbog čega nije odmah jasno radi li se o živim bićima, strojevima ili kombinaciji oboje.
+Površine njihovih tijela tamne su i reflektirajuće, s prisutnim narančastim i zlatnim svjetlosnim detaljima koji podsjećaju na energetske impulse ili dijelove njihove tehnologije. Vizualni dizajn aliena namjerno djeluje neljudski i neobično, ali bez agresivnih ili monstruoznih obilježja.
+Glavni izvanzemaljski likovi, poput Kartografa, Analitičara i Inženjera, razlikuju se prvenstveno kroz detalje u silueti, držanju i elementima okruženja povezanima s njihovom funkcijom na brodu.
 ### 4.3 Dizajni okružja
-
+Radnja igre odvija se unutar velikog izvanzemaljskog broda koji orbitira oko Zemlje. Okruženje je dizajnirano kako bi ostavljalo dojam tehnološki vrlo naprednog, ali neljudskog prostora.
+Prostorije i hodnici koriste tamne metalne površine, reflektirajuće materijale i geometrijske uzorke osvijetljene sitnim narančastim i zlatnim svjetlosnim elementima. Arhitektura broda temelji se na kombinaciji organskih oblika i futurističke tehnologije, zbog čega prostor djeluje istovremeno umjetno i živo.
+Ključna okruženja u igri uključuju komoru za buđenje, centralni hodnik, arhivu, laboratorij, inženjerski dio broda, jezgru broda i kontrolnu sobu. Svaka prostorija ima vlastitu funkciju i vizualni identitet, ali sve dijele isti mračni sci-fi stil.
+Kroz prozore i pojedine dijelove broda povremeno je vidljiva Zemlja, čime se dodatno naglašava osjećaj udaljenosti i zatočenosti na brodu.
 ## 5.  ZVUK I GLAZBA
 ### 5.1. Zvučni efekti
 
