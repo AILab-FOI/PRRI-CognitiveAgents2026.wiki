@@ -154,7 +154,7 @@ Tijekom igre razgovara s protagonistom o sjećanjima, izborima i ljudskoj prirod
 
 ## 4.  VIZUALI
 ### 4.1 Vizualni stil
-Vizualni identitet igre temelji se na mračnoj i atmosferičnoj sci-fi estetici koja kombinira minimalistički futurizam s organskim, gotovo neprirodnim elementima. Glavni cilj vizualnog stila je stvoriti osjećaj izolacije, nelagode i konstantne nesigurnosti tijekom istraživanja izvanzemaljskog broda.
+Vizualni identitet igre temelji se na atmosferičnoj sci-fi estetici koja kombinira minimalistički futurizam s organskim, gotovo neprirodnim elementima. Glavni cilj vizualnog stila je stvoriti osjećaj izolacije, stranosti i promatranja tijekom istraživanja izvanzemaljskog broda.
 
 Dominantne boje su tamni tonovi crne, sive i metalik plave, uz kontrastne narančaste i zlatne svjetlosne detalje koji predstavljaju izvanzemaljsku tehnologiju i energetske sustave broda. Rasvjeta je prigušena i fokusirana, čime se dodatno naglašavaju ogromni prazni prostori i osjećaj hladnoće okruženja.
 
@@ -163,13 +163,19 @@ Vizualni stil igre naglašavaju atmosferu i misterij umjesto akcije. Fokus nije 
 
 ### 4.2 Dizajn likova
 Dizajn likova temelji se na kontrastu između ljudi i izvanzemaljskih bića kako bi se dodatno naglasio osjećaj stranosti i nelagode tijekom igre.
-Igračev lik prikazan je realistično i proporcionalno ljudskoj anatomiji, dok su izvanzemaljci prikazani kao visoka humanoidna bića izduženih proporcija. Njihov izgled kombinira organske i tehnološke elemente, zbog čega nije odmah jasno radi li se o živim bićima, strojevima ili kombinaciji oboje.
-Površine njihovih tijela tamne su i reflektirajuće, s prisutnim narančastim i zlatnim svjetlosnim detaljima koji podsjećaju na energetske impulse ili dijelove njihove tehnologije. Vizualni dizajn aliena namjerno djeluje neljudski i neobično, ali bez agresivnih ili monstruoznih obilježja.
-Glavni izvanzemaljski likovi, poput Kartografa, Analitičara i Inženjera, razlikuju se prvenstveno kroz detalje u silueti, držanju i elementima okruženja povezanima s njihovom funkcijom na brodu.
+Igračev lik prikazan je realistično i proporcionalno ljudskoj anatomiji, dok su izvanzemaljci prikazani kao visoka humanoidna bića izduženih proporcija. 
+
+Njihov izgled kombinira organske i tehnološke elemente, zbog čega nije odmah jasno radi li se o živim bićima, strojevima ili kombinaciji oboje.
+Površine njihovih tijela tamne su i reflektirajuće, s prisutnim narančastim i zlatnim svjetlosnim detaljima koji podsjećaju na energetske impulse ili dijelove njihove tehnologije. Vizualni dizajn izvanzemaljaca namjerno djeluje neljudski i neobično, ali bez agresivnih ili monstruoznih obilježja.
+
+Lica i pokreti izvanzemaljaca namjerno su teško čitljivi ljudskom promatraču. Njihove emocije i reakcije ne prate ljudske obrasce izražavanja, zbog čega razgovori često stvaraju osjećaj distance i nesigurnosti.
+
 ### 4.3 Dizajni okružja
-Radnja igre odvija se unutar velikog izvanzemaljskog broda koji orbitira oko Zemlje. Okruženje je dizajnirano kako bi ostavljalo dojam tehnološki vrlo naprednog, ali neljudskog prostora.
+Radnja igre odvija se unutar velikog izvanzemaljskog broda koji orbitira oko Zemlje. Okruženje je dizajnirano kako bi ostavljalo dojam tehnološki vrlo naprednog, ali neljudskog prostora.Prostor broda više podsjeća na istraživački kompleks i arhiv nego na klasičan vojni ili industrijski svemirski brod.
+
 Prostorije i hodnici koriste tamne metalne površine, reflektirajuće materijale i geometrijske uzorke osvijetljene sitnim narančastim i zlatnim svjetlosnim elementima. Arhitektura broda temelji se na kombinaciji organskih oblika i futurističke tehnologije, zbog čega prostor djeluje istovremeno umjetno i živo.
-Ključna okruženja u igri uključuju komoru za buđenje, centralni hodnik, arhivu, laboratorij, inženjerski dio broda, jezgru broda i kontrolnu sobu. Svaka prostorija ima vlastitu funkciju i vizualni identitet, ali sve dijele isti mračni sci-fi stil.
+
+Ključna okruženja u igri uključuju komoru za buđenje, centralni hodnik, prostor ispred kontrolne sobe, arhivu (Archive Chamber), laboratorijski dio broda (Specimen Bay), odbačenu komoru za subjekte (Discarded Room), inženjerski sektor (Engineering Bay), kontrolnu sobu i skrivenu jezgru broda. Svaka prostorija ima vlastitu funkciju i vizualni identitet, ali sve dijele isti minimalistički i atmosferični sci-fi stil te osjećaj izolacije i stranosti.
 Kroz prozore i pojedine dijelove broda povremeno je vidljiva Zemlja, čime se dodatno naglašava osjećaj udaljenosti i zatočenosti na brodu.
 ## 5.  ZVUK I GLAZBA
 ### 5.1. Zvučni efekti
